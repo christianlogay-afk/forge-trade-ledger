@@ -38,3 +38,7 @@ Those are private, and none of them are needed to verify the trade record. The c
 ## Product
 
 Forge Trader Crypto free paper mode and live plans: https://forgetrading.org
+
+## Trading gaps
+
+The ledger shows no trades between October 22 and November 22, 2026. That window is empty because the account had no funds available to trade, not because trades were withheld. Trading resumed November 22, 2026 once the account was funded.
